@@ -8,11 +8,11 @@
 </head>
 <body>
     <header>
-        <h2 id="h2zinho">Doceria Mel & Cia</h2>
+        <h2 class="h2zinho">Doceria Mel & Cia</h2>
         <nav class="navbar">
-       <a href="#">Cardápio</a>
-       <a href="#">Encomenda</a>
-       <a href="#">Contato</a>
+       <a href="#" class="links">Cardápio</a>
+       <a href="#" class="links">Encomenda</a>
+       <a href="#" class="links">Contato</a>
         </nav>
     </header>
     <main class="uhu">
@@ -45,16 +45,30 @@
                 </div>
             </div>
         </section>
-        <section>]
-            <h4 calss="enc">Encomenda</h4>
+        <section>
+            <h2 class="enc">Encomenda</h2>
             <div class="encomenda">
            
-                <p>Deixe seu nome e telefone que a doceria entra em contato para<br>combinar o pedido</p>
-                <h3 class="h3z">Nome</h3> 
-                <h3 class="h3z">Telefone</h3>  
+                <p id="parag">Deixe seu nome e telefone que a doceria entra em contato para<br>combinar o pedido</p>
+                <label for="Nome">
+                    Nome:
+                    <br>
+                    <input type="text">
+                </label>
+                <br>
+                <label for="Telefone">
+                    Telefone:
+                    <br>
+                    <input type="tel">
+                </label>
+                <br> <br>
                  <button class="button">Enviar</button>              
             </div>
         </section>
     </main>
+    <footer>
+         <h2 class="h2zinho">Doceria Mel & Cia</h2>
+         <p id="id">Telefone para encomenda: (48)90000-0000</p>
+    </footer>
 </body>
 </html>

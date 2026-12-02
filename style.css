@@ -10,8 +10,12 @@ header{
     justify-content: space-between;
     align-items: center;
 }
-#h2zinho{
+.h2zinho{
     color: white;
+}
+
+.links{
+   color: #ebabcd;
 }
 main{
     background-color: #fff;
@@ -33,6 +37,8 @@ main{
     border-radius: 8px;
     font-size: 12px;
 }
+:hover.button{
+    border: 2px solid rgb(110, 52, 87);}
 
 #h2zao{
     color: rgb(138, 42, 109);
@@ -78,9 +84,9 @@ main{
 
 }
 .encomenda{
-    background-color: #ebabcd;
+    background-color: #fde3f1;
     border-radius: 7px;
-    height: 200px;
+    height: 250px;
     width: 300px;
     align-items: center;
     display: flex;
@@ -89,7 +95,26 @@ main{
     margin: 5rem;
 }
 .enc{
-    font-size: large;
-     margin: 5rem;
-     color: #6e1c48;
+color: rgb(138, 42, 109);
+display: flex;
+margin-top: 5rem;
+
+}
+:hover.encomenda{
+    border: 2px solid rgb(168, 79, 132);}
+#parag{
+    font-size: 15px;
+    margin: 7px;
+}
+
+footer{
+    display: flex;
+    height: 50px;
+    background-color: rgb(110, 37, 85);
+    justify-content: space-between;
+    align-items: center;
+}
+
+#id{
+    color: white;
 }
